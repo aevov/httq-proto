@@ -44,4 +44,6 @@ The **Quantum Name System (QNS)** maps human-readable `.q` domains to QIK hashes
 This repository serves as the canonical spec. Reference implementations will be provided in Rust.
 
 ---
+
+This is an important utility in **Quantum Lattice Cryptography** : https://github.com/aevov/quantum-lattice-cryptography
 © 2026 WPWakanda LLC / Aevov AI Technologies.
