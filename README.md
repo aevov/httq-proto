@@ -18,6 +18,16 @@ HTTQ replaces the location-based addressing of TCP/IP/DNS with **Identity-Based 
 - **Old Web**: "Where is this resource?" (IP Address)
 - **New Web**: "Who signed this resource?" (Cryptographic Identity)
 
+## Position Layer
+
+The position section 1 refers to is published, and it is not this specification.
+[aevov/philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence) publishes that position as seven papers, with an attribution record
+naming Ifá cosmology as the root, and the same papers are rendered as pages on
+[spaces/wpwakanda/philosophy-of-intelligence](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence).
+[aevov/physics-of-intelligence](https://github.com/aevov/physics-of-intelligence) states the conditions under which the position becomes a checkable claim,
+and the addressing and transport below are one implementation surface of it. HTTQ Protocol states an addressing
+and transport scheme, and adds no premise to that position.
+
 ## 2. Addressing Scheme (`httq://`)
 An HTTQ address is a **Quantum Identity Key (QIK)** hash.
 
